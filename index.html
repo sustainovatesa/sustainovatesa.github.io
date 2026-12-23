@@ -239,7 +239,10 @@ f.addEventListener('submit',async e=>{
   e.preventDefault();
   if(!f.checkValidity()){m.textContent='Please add your name, a valid email and a message.';return}
   const key=f.access_key.value;
-  if(key==='WEB3FORMS_KEY'){m.textContent='Preview only: the form will be connected when the site goes live.';return}
+  if(key==='WEB3FORMS_KEY'){
+    const b=`Name: ${f.name.value}\nEmail: ${f.email.value}\nOrganisation: ${f.organisation.value}\n\n${f.message.value}`;
+    location.href='mailto:info@sustainovate.sa.com?subject='+encodeURIComponent('Enquiry from '+f.name.value)+'&body='+encodeURIComponent(b);
+    m.textContent='Your email app should open with the message ready. If it does not, write to info@sustainovate.sa.com.';return}
   m.textContent='Sending...';
   try{
     const r=await fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(f)});
