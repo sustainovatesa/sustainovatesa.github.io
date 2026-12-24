@@ -57,7 +57,7 @@ nav a:hover{color:var(--paper)}
 .hero .tag b{color:var(--green-l);font-weight:600}
 .hero p.lead{font-size:19px;color:var(--mist)}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
-.hero figure{margin:0;position:relative;background:#000 url(ghada.jpg) center 18%/cover;min-height:420px}
+.hero figure{margin:0;position:relative;background:#000 url(kings.jpg) center 40%/cover;min-height:420px}
 .hero figure::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0,rgba(11,11,12,0) 30%)}
 @media(max-width:860px){.hero{grid-template-columns:1fr;min-height:0}.hero figure{order:-1;min-height:62vh;background-position:center 15%}.hero figure::after{background:linear-gradient(0deg,var(--ink) 0,rgba(11,11,12,0) 40%)}.hero .txt{padding-top:8px}}
 </style>
@@ -68,7 +68,7 @@ nav a:hover{color:var(--paper)}
     <p class="lead">The next opportunity for growth may already exist in something you have built. We find it, design the model around it, and lead the work from decision to execution.</p>
     <div class="cta"><a class="btn g" href="#contact">Start a conversation</a><a class="btn" href="#vision">Watch the founder's vision</a></div>
   </div>
-  <figure role="img" aria-label="Ghada Mohammed Rashwan among glass chess pieces"></figure>
+  <figure role="img" aria-label="Glass and black chess kings on a marble board"></figure>
 </section>
 
 <style>
@@ -150,21 +150,26 @@ nav a:hover{color:var(--paper)}
 
 <style>
 .partners{background:var(--paper);color:var(--ink);padding:96px 0}
-.partners h3{font-family:Inter,sans-serif;font-size:15px;font-weight:600;color:var(--grey);margin:44px 0 18px}
 .partners>.wrap>p{color:#2a2a2e;font-size:17px}
-.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
-.logos div{background:#fff;border:1px solid #e2e2e0;display:flex;align-items:center;justify-content:center;padding:18px;aspect-ratio:3/2}
-.logos div.d{background:var(--ink);border-color:var(--ink)}
-.logos img{max-height:72px;width:auto;object-fit:contain}
+.ptn{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:40px}
+.ptn a,.ptn div{display:grid;grid-template-rows:120px auto;gap:14px;background:#fff;border:1px solid #e2e2e0;padding:24px;text-decoration:none;color:var(--ink)}
+.ptn .lg{display:flex;align-items:center;justify-content:center;background:var(--ink)}
+.ptn .lg img{max-height:84px;width:auto}
+.ptn b{font:600 17px Inter,sans-serif}
+.ptn span{color:var(--grey);font-size:15px}
+.ptn code{font:600 15px Inter,sans-serif;color:var(--green);background:#eef5f0;padding:2px 8px}
+.ptn a:hover,.ptn a:focus-visible{border-color:var(--green)}
 </style>
 <section class="partners" id="partners">
   <div class="wrap">
     <h2>The board is never decided by a single piece.</h2>
-    <p>It is decided by pieces that open the way for one another. Thank you to the partners who moved with us through our first two years.</p>
-    <h3>Strategic partners</h3>
-    <div class="logos" id="lg1"></div>
-    <h3>Partners in success</h3>
-    <div class="logos" id="lg2"></div>
+    <p>It is decided by pieces that open the way for one another.</p>
+    <div class="ptn">
+      <a href="https://kjrstudioksa.com" target="_blank" rel="noopener">
+        <span class="lg"><img src="p-kjr.png" alt="KJR Studio"></span>
+        <span><b>KJR Studio</b><br>Technology and creative execution partner. Clients referred by SustAInovate receive 15% off with the code <code>SUSTAINOVATE</code>.</span>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -214,7 +219,7 @@ footer img{height:36px;width:auto}
 <footer>
   <div class="wrap">
     <img src="logo.png" alt="SustAInovate.Co.SA">
-    <span>© <span id="yr">2026</span> SustAInovate.Co.SA. All rights reserved.</span>
+    <span>© <span id="yr">2026</span> SustAInovate.Co.SA. All rights reserved. · Website by <a href="https://kjrstudioksa.com" target="_blank" rel="noopener">KJR Studio</a></span>
   </div>
 </footer>
 
@@ -227,12 +232,6 @@ const svc=[
  ['Technology & AI','We define how technology and artificial intelligence can serve that growth, practically.']
 ];
 document.getElementById('svc').innerHTML=svc.map((s,i)=>`<div><span>${['I','II','III','IV'][i]}</span><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
-const dark=new Set(['hamat','kjr','paywaz']);
-const strat=[['paywaz','Paywaz'],['gnfz','Global Network for Zero'],['weekone','WeekOne'],['infisum','Infinite Sum Modeling'],['wbs','World Business Summit'],['hamat','Hamat Business'],['drbeauty','DR Beauty Care'],['idea','International Digital Economies Association'],['gwdn','Global Women\'s Development Network'],['iwdc','IWDC 2026'],['cdf','Community Development Foundation'],['g100','The Club G100'],['genuineq','GenuineQ']];
-const supp=[['kjr','KJR Studio'],['consultation','The Consultation Center'],['wbaf','World Business Angels Investment Forum'],['altag','Altag Aldawli Contracting'],['herstory','HerStory'],['sheworks','SheWorks'],['codefounders','CodeFounders'],['altshift','ALT + Shift'],['winglobal','WIN Global'],['globalfinance','Global Finance'],['nest','Nest Accelerator']];
-const tile=([f,n])=>`<div${dark.has(f)?' class="d"':''}><img src="p-${f}.png" alt="${n}" title="${n}"></div>`;
-document.getElementById('lg1').innerHTML=strat.map(tile).join('');
-document.getElementById('lg2').innerHTML=supp.map(tile).join('');
 document.getElementById('yr').textContent=new Date().getFullYear();
 const f=document.getElementById('f'),m=document.getElementById('msg');
 f.addEventListener('submit',async e=>{
