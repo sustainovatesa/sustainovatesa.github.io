@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coming soon | SustAInovate.Co.SA</title>
+<meta name="description" content="This section of SustAInovate.Co.SA is under process.">
+<meta property="og:title" content="Coming soon | SustAInovate.Co.SA">
+<meta property="og:description" content="This section of SustAInovate.Co.SA is under process.">
+<meta property="og:image" content="poster.jpg">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="index.html" aria-label="SustAInovate home"><img src="logo.png" alt="SustAInovate.Co.SA"></a>
+<button id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="nav">&#9776;</button>
+<nav class="main" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="partners.html">Our Partners</a><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a>
+<div class="more"><button type="button" aria-expanded="false">More <span aria-hidden="true">&#9662;</span></button><div class="menu"><a href="soon.html?p=what-we-do">What We Do<small>Soon</small></a><a href="soon.html?p=selected-work">Selected Work<small>Soon</small></a><a href="soon.html?p=how-we-work">How We Work<small>Soon</small></a><a href="soon.html?p=user-journeys">User Journeys<small>Soon</small></a><a href="soon.html?p=partner-login">Client & Partner Login<small>Soon</small></a></div></div>
+<a class="book" href="book.html">Book a Meeting</a><a class="lang" href="soon.html?p=arabic" lang="ar">العربية</a></nav>
+</div></header>
+<main>
+<section class="phero" style="min-height:60vh;display:flex;align-items:center"><div class="wrap">
+<div class="eyebrow">Under process</div>
+<h1 id="st">Coming soon.</h1>
+<p>This part of SustAInovate.Co.SA is being prepared and will open in a later phase.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn g" href="index.html">Back to home</a><a class="btn" href="contact.html">Contact us</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<img src="logo.png" alt="SustAInovate.Co.SA" loading="lazy">
+<div class="links"><a href="about.html">About Us</a><a href="partners.html">Our Partners</a><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a><a href="book.html">Book a Meeting</a><a href="contact.html#privacy">Privacy</a></div>
+<div class="copy">© <span class="yr">2026</span> SustAInovate.Co.SA. All rights reserved. · Website by <a href="https://kjrstudioksa.com" target="_blank" rel="noopener">KJR Studio</a></div>
+</div></footer>
+<script>
+document.querySelectorAll('.yr').forEach(e=>e.textContent=new Date().getFullYear());
+const mb=document.getElementById('mbtn'),nv=document.getElementById('nav');
+mb.onclick=()=>{const o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+const mo=document.querySelector('.more'),mob=mo.querySelector('button');
+mob.onclick=e=>{e.stopPropagation();const o=mo.classList.toggle('open');mob.setAttribute('aria-expanded',o)};
+document.addEventListener('click',()=>{mo.classList.remove('open');mob.setAttribute('aria-expanded','false')});
+</script>
+<script>
+const n={'what-we-do':'What We Do','selected-work':'Selected Work','how-we-work':'How We Work','user-journeys':'User Journeys','partner-login':'Client & Partner Login','arabic':'النسخة العربية'};
+const p=new URLSearchParams(location.search).get('p');if(n[p])document.getElementById('st').textContent=n[p]+': coming soon.';
+</script>
+</body>
+</html>

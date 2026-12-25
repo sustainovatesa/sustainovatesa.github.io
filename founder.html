@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Founder&#x27;s Perspective | SustAInovate.Co.SA</title>
+<meta name="description" content="The founder&#x27;s vision for SustAInovate.Co.SA by Ghada Mohammed Rashwan, Founder &amp; CEO.">
+<meta property="og:title" content="Founder&#x27;s Perspective | SustAInovate.Co.SA">
+<meta property="og:description" content="The founder&#x27;s vision for SustAInovate.Co.SA by Ghada Mohammed Rashwan, Founder &amp; CEO.">
+<meta property="og:image" content="poster.jpg">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="index.html" aria-label="SustAInovate home"><img src="logo.png" alt="SustAInovate.Co.SA"></a>
+<button id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="nav">&#9776;</button>
+<nav class="main" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="partners.html">Our Partners</a><a href="founder.html" aria-current=page>Founder's Perspective</a><a href="contact.html">Contact Us</a>
+<div class="more"><button type="button" aria-expanded="false">More <span aria-hidden="true">&#9662;</span></button><div class="menu"><a href="soon.html?p=what-we-do">What We Do<small>Soon</small></a><a href="soon.html?p=selected-work">Selected Work<small>Soon</small></a><a href="soon.html?p=how-we-work">How We Work<small>Soon</small></a><a href="soon.html?p=user-journeys">User Journeys<small>Soon</small></a><a href="soon.html?p=partner-login">Client & Partner Login<small>Soon</small></a></div></div>
+<a class="book" href="book.html">Book a Meeting</a><a class="lang" href="soon.html?p=arabic" lang="ar">العربية</a></nav>
+</div></header>
+<main>
+<section class="phero"><div class="wrap">
+<div class="eyebrow">Founder's Perspective</div>
+<h1>The same board. A possibility we have yet to see.</h1>
+<p>The vision behind SustAInovate, in the words of its founder.</p>
+</div></section>
+<style>.fv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:56px;align-items:center}.fv p{color:var(--mist);font-size:17px}
+.sig{font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--paper);margin-top:24px}.sig small{display:block;font:500 14px Inter,sans-serif;color:var(--muted);margin-top:4px}
+@media(max-width:860px){.fv{grid-template-columns:1fr}}</style>
+<section><div class="wrap fv">
+<div>
+<div class="eyebrow">The Founder's Vision</div>
+<h2>Our third year. Our next move.</h2>
+<p>Two years in, SustAInovate helps founders and organisations turn what they have built into the next source of growth.</p>
+<p>We don't stop at the strategy. We lead the work until the move is made and its results are visible.</p>
+<div class="sig">Ghada Mohammed Rashwan<small>Founder &amp; CEO, SustAInovate.Co.SA</small></div>
+</div>
+<video class="vid" controls playsinline preload="none" poster="poster.jpg" aria-label="The Founder's Vision video"><source src="founders-vision.mp4" type="video/mp4"></video>
+</div></section>
+<section class="light"><div class="wrap split">
+<img src="kings.jpg" alt="Glass and black chess kings on a marble board" loading="lazy">
+<div>
+<div class="eyebrow">The chess philosophy</div>
+<h2>Why chess.</h2>
+<p>On a chessboard, a single move can change the role of every piece. A piece that has stayed outside the action may become the one that opens the way.</p>
+<p class="quote">What becomes possible if we move this piece somewhere else?</p>
+<p>That question is where every engagement at SustAInovate begins.</p>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<img src="logo.png" alt="SustAInovate.Co.SA" loading="lazy">
+<div class="links"><a href="about.html">About Us</a><a href="partners.html">Our Partners</a><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a><a href="book.html">Book a Meeting</a><a href="contact.html#privacy">Privacy</a></div>
+<div class="copy">© <span class="yr">2026</span> SustAInovate.Co.SA. All rights reserved. · Website by <a href="https://kjrstudioksa.com" target="_blank" rel="noopener">KJR Studio</a></div>
+</div></footer>
+<script>
+document.querySelectorAll('.yr').forEach(e=>e.textContent=new Date().getFullYear());
+const mb=document.getElementById('mbtn'),nv=document.getElementById('nav');
+mb.onclick=()=>{const o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+const mo=document.querySelector('.more'),mob=mo.querySelector('button');
+mob.onclick=e=>{e.stopPropagation();const o=mo.classList.toggle('open');mob.setAttribute('aria-expanded',o)};
+document.addEventListener('click',()=>{mo.classList.remove('open');mob.setAttribute('aria-expanded','false')});
+</script>
+
+</body>
+</html>

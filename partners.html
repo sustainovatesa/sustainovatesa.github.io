@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Partners | SustAInovate.Co.SA</title>
+<meta name="description" content="SustAInovate.Co.SA official partners and strategic partnerships.">
+<meta property="og:title" content="Our Partners | SustAInovate.Co.SA">
+<meta property="og:description" content="SustAInovate.Co.SA official partners and strategic partnerships.">
+<meta property="og:image" content="poster.jpg">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="index.html" aria-label="SustAInovate home"><img src="logo.png" alt="SustAInovate.Co.SA"></a>
+<button id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="nav">&#9776;</button>
+<nav class="main" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="partners.html" aria-current=page>Our Partners</a><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a>
+<div class="more"><button type="button" aria-expanded="false">More <span aria-hidden="true">&#9662;</span></button><div class="menu"><a href="soon.html?p=what-we-do">What We Do<small>Soon</small></a><a href="soon.html?p=selected-work">Selected Work<small>Soon</small></a><a href="soon.html?p=how-we-work">How We Work<small>Soon</small></a><a href="soon.html?p=user-journeys">User Journeys<small>Soon</small></a><a href="soon.html?p=partner-login">Client & Partner Login<small>Soon</small></a></div></div>
+<a class="book" href="book.html">Book a Meeting</a><a class="lang" href="soon.html?p=arabic" lang="ar">العربية</a></nav>
+</div></header>
+<main>
+<section class="phero"><div class="wrap">
+<div class="eyebrow">Our Partners</div>
+<h1>The board is never decided by a single piece.</h1>
+<p>It is decided by pieces that open the way for one another.</p>
+</div></section>
+<style>.pv{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:56px;align-items:center}.pv p{color:var(--mist);font-size:17px}@media(max-width:860px){.pv{grid-template-columns:1fr}}
+.ptn{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:40px}
+.ptn a{display:grid;grid-template-rows:120px auto;gap:14px;background:#fff;border:1px solid #e2e2e0;padding:24px;text-decoration:none;color:var(--ink)}
+.ptn .lg{display:flex;align-items:center;justify-content:center;background:var(--ink)}
+.ptn .lg img{max-height:84px;width:auto}
+.ptn b{font:600 17px Inter,sans-serif}.ptn span{color:var(--grey);font-size:15px}
+.ptn code{font:600 15px Inter,sans-serif;color:var(--green);background:#eef5f0;padding:2px 8px}
+.ptn a:hover,.ptn a:focus-visible{border-color:var(--green)}</style>
+<section><div class="wrap pv">
+<video class="vid" controls playsinline preload="none" poster="partners-poster.jpg" aria-label="Our Strategic Partners video"><source src="partners.mp4" type="video/mp4"></video>
+<div><div class="eyebrow">Our strategic partners</div><h2>Partnerships that expand what is possible.</h2>
+<p>Every partnership we build is a move that opens new ground, for our partners, for our clients, and for the markets we serve together.</p></div>
+</div></section>
+<section class="light"><div class="wrap">
+<div class="eyebrow">Official partners</div>
+<h2>With us on the board.</h2>
+<div class="ptn">
+<a href="https://kjrstudioksa.com" target="_blank" rel="noopener"><span class="lg"><img src="p-kjr.png" alt="KJR Studio"></span>
+<span><b>KJR Studio</b><br>Technology and creative execution partner. Clients referred by SustAInovate receive 15% off with the code <code>SUSTAINOVATE</code>.</span></a>
+</div>
+<p style="margin-top:32px">Interested in partnering with SustAInovate? <a href="contact.html" style="color:var(--green);font-weight:600">Get in touch</a>.</p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<img src="logo.png" alt="SustAInovate.Co.SA" loading="lazy">
+<div class="links"><a href="about.html">About Us</a><a href="partners.html">Our Partners</a><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a><a href="book.html">Book a Meeting</a><a href="contact.html#privacy">Privacy</a></div>
+<div class="copy">© <span class="yr">2026</span> SustAInovate.Co.SA. All rights reserved. · Website by <a href="https://kjrstudioksa.com" target="_blank" rel="noopener">KJR Studio</a></div>
+</div></footer>
+<script>
+document.querySelectorAll('.yr').forEach(e=>e.textContent=new Date().getFullYear());
+const mb=document.getElementById('mbtn'),nv=document.getElementById('nav');
+mb.onclick=()=>{const o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+const mo=document.querySelector('.more'),mob=mo.querySelector('button');
+mob.onclick=e=>{e.stopPropagation();const o=mo.classList.toggle('open');mob.setAttribute('aria-expanded',o)};
+document.addEventListener('click',()=>{mo.classList.remove('open');mob.setAttribute('aria-expanded','false')});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Us | SustAInovate.Co.SA</title>
+<meta name="description" content="About SustAInovate.Co.SA: a Saudi consultancy for business growth, market and partnership development, and digital and AI strategy.">
+<meta property="og:title" content="About Us | SustAInovate.Co.SA">
+<meta property="og:description" content="About SustAInovate.Co.SA: a Saudi consultancy for business growth, market and partnership development, and digital and AI strategy.">
+<meta property="og:image" content="poster.jpg">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="index.html" aria-label="SustAInovate home"><img src="logo.png" alt="SustAInovate.Co.SA"></a>
+<button id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="nav">&#9776;</button>
+<nav class="main" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html" aria-current=page>About Us</a><a href="partners.html">Our Partners</a><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a>
+<div class="more"><button type="button" aria-expanded="false">More <span aria-hidden="true">&#9662;</span></button><div class="menu"><a href="soon.html?p=what-we-do">What We Do<small>Soon</small></a><a href="soon.html?p=selected-work">Selected Work<small>Soon</small></a><a href="soon.html?p=how-we-work">How We Work<small>Soon</small></a><a href="soon.html?p=user-journeys">User Journeys<small>Soon</small></a><a href="soon.html?p=partner-login">Client & Partner Login<small>Soon</small></a></div></div>
+<a class="book" href="book.html">Book a Meeting</a><a class="lang" href="soon.html?p=arabic" lang="ar">العربية</a></nav>
+</div></header>
+<main>
+<section class="phero"><div class="wrap">
+<div class="eyebrow">About Us</div>
+<h1>Growth that keeps finding new sources.</h1>
+<p>SustAInovate.Co.SA is a Saudi consultancy working at the meeting point of sustainability, innovation and AI strategy. We help founders and organisations turn what they have already built into their next source of growth.</p>
+</div></section>
+<section class="light"><div class="wrap split">
+<img src="move.jpg" alt="A hand moving a glass knight on a marble chessboard" loading="lazy">
+<div>
+<div class="eyebrow">Company profile</div>
+<h2>A piece that has stayed outside the action may become the one that opens the way.</h2>
+<p>A relationship nurtured over years, expertise applied in only one area, an idea still waiting to find its place. Our work begins by asking what becomes possible if that piece moves somewhere else.</p>
+<p>From that question, we design the model around the opportunity and lead the work until the move is made and its results are visible.</p>
+</div></div></section>
+<section><div class="wrap">
+<div class="eyebrow">Core capabilities</div>
+<h2 style="margin-bottom:40px">Four areas of work, one aim.</h2>
+<div class="grid4"><div><span>I</span><h3>Growth pathways</h3><p>We redesign the routes to growth, starting from the assets, relationships and expertise you already have.</p></div><div><span>II</span><h3>Business models</h3><p>We develop business models and new revenue streams that turn potential into profit.</p></div><div><span>III</span><h3>Partnerships</h3><p>We build partnerships that expand what is possible, locally and internationally.</p></div><div><span>IV</span><h3>Technology & AI</h3><p>We define how technology and artificial intelligence can serve that growth, practically.</p></div></div>
+</div></section>
+<style>.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.three h3{color:var(--ink)}.three div{border-top:2px solid var(--green);padding-top:20px}@media(max-width:860px){.three{grid-template-columns:1fr}}</style>
+<section class="light"><div class="wrap">
+<div class="eyebrow">What we focus on</div>
+<h2 style="margin-bottom:40px">From decision to execution.</h2>
+<div class="three">
+<div><h3>Business growth</h3><p>New revenue streams and business models built on the strengths an organisation already has, so profitability reaches beyond a single opportunity.</p></div>
+<div><h3>Market &amp; partnership development</h3><p>Partnerships that open new markets, locally and internationally, with every party gaining from the move.</p></div>
+<div><h3>Digital strategy</h3><p>A practical plan for how technology and artificial intelligence serve growth, from priorities to execution.</p></div>
+</div></div></section>
+<section style="background:var(--char)"><div class="wrap split">
+<img src="walk.jpg" alt="Walking between giant glass chess pieces" loading="lazy">
+<div><h2>Let's find your next move.</h2><p style="color:var(--mist)">Tell us what you have built and where you want it to go.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn g" href="book.html">Book a meeting</a><a class="btn" href="contact.html">Contact us</a></div></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<img src="logo.png" alt="SustAInovate.Co.SA" loading="lazy">
+<div class="links"><a href="about.html">About Us</a><a href="partners.html">Our Partners</a><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a><a href="book.html">Book a Meeting</a><a href="contact.html#privacy">Privacy</a></div>
+<div class="copy">© <span class="yr">2026</span> SustAInovate.Co.SA. All rights reserved. · Website by <a href="https://kjrstudioksa.com" target="_blank" rel="noopener">KJR Studio</a></div>
+</div></footer>
+<script>
+document.querySelectorAll('.yr').forEach(e=>e.textContent=new Date().getFullYear());
+const mb=document.getElementById('mbtn'),nv=document.getElementById('nav');
+mb.onclick=()=>{const o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+const mo=document.querySelector('.more'),mob=mo.querySelector('button');
+mob.onclick=e=>{e.stopPropagation();const o=mo.classList.toggle('open');mob.setAttribute('aria-expanded',o)};
+document.addEventListener('click',()=>{mo.classList.remove('open');mob.setAttribute('aria-expanded','false')});
+</script>
+
+</body>
+</html>

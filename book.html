@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a Meeting | SustAInovate.Co.SA</title>
+<meta name="description" content="Book a meeting with SustAInovate.Co.SA on Zoom or Google Meet.">
+<meta property="og:title" content="Book a Meeting | SustAInovate.Co.SA">
+<meta property="og:description" content="Book a meeting with SustAInovate.Co.SA on Zoom or Google Meet.">
+<meta property="og:image" content="poster.jpg">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="index.html" aria-label="SustAInovate home"><img src="logo.png" alt="SustAInovate.Co.SA"></a>
+<button id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="nav">&#9776;</button>
+<nav class="main" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="partners.html">Our Partners</a><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a>
+<div class="more"><button type="button" aria-expanded="false">More <span aria-hidden="true">&#9662;</span></button><div class="menu"><a href="soon.html?p=what-we-do">What We Do<small>Soon</small></a><a href="soon.html?p=selected-work">Selected Work<small>Soon</small></a><a href="soon.html?p=how-we-work">How We Work<small>Soon</small></a><a href="soon.html?p=user-journeys">User Journeys<small>Soon</small></a><a href="soon.html?p=partner-login">Client & Partner Login<small>Soon</small></a></div></div>
+<a class="book" href="book.html" aria-current=page>Book a Meeting</a><a class="lang" href="soon.html?p=arabic" lang="ar">العربية</a></nav>
+</div></header>
+<main>
+<section class="phero"><div class="wrap">
+<div class="eyebrow">Book a Meeting</div>
+<h1>Choose a time. We will send the invitation.</h1>
+<p>Request a meeting on Zoom or Google Meet. We confirm by email with the meeting link and a calendar invitation.</p>
+</div></section>
+<style>.bk{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px}.bk ol{color:var(--mist);padding-left:20px}.bk li{margin-bottom:12px}@media(max-width:860px){.bk{grid-template-columns:1fr}}</style>
+<section style="padding-top:40px"><div class="wrap bk">
+<div>
+<h3>How it works</h3>
+<ol><li>Choose the platform, the date and a time window that suit you.</li><li>We check availability and reply by email.</li><li>You receive the confirmation and a calendar invitation with the meeting link.</li></ol>
+<p class="note">Times are in Saudi Arabia time (GMT+3).</p>
+</div>
+<form id="bf" novalidate>
+<fieldset><legend>Platform</legend><label><input type="radio" name="platform" value="Zoom" checked> Zoom</label><label><input type="radio" name="platform" value="Google Meet"> Google Meet</label></fieldset>
+<div class="row"><label>Preferred date<input name="date" type="date" required></label>
+<label>Time window<select name="time"><option>Morning (9:00 to 12:00)</option><option>Afternoon (12:00 to 16:00)</option><option>Evening (16:00 to 19:00)</option></select></label></div>
+<div class="row"><label>Name<input name="name" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label></div>
+<div class="row"><label>Organisation<input name="organisation" autocomplete="organization"></label><label>Duration<select name="duration"><option>30 minutes</option><option>60 minutes</option></select></label></div>
+<label>What would you like to discuss?<textarea name="topic" required></textarea></label>
+<button class="btn g" type="submit" style="justify-self:start">Request meeting</button>
+<div class="msg" role="status"></div>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap">
+<img src="logo.png" alt="SustAInovate.Co.SA" loading="lazy">
+<div class="links"><a href="about.html">About Us</a><a href="partners.html">Our Partners</a><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a><a href="book.html">Book a Meeting</a><a href="contact.html#privacy">Privacy</a></div>
+<div class="copy">© <span class="yr">2026</span> SustAInovate.Co.SA. All rights reserved. · Website by <a href="https://kjrstudioksa.com" target="_blank" rel="noopener">KJR Studio</a></div>
+</div></footer>
+<script>
+document.querySelectorAll('.yr').forEach(e=>e.textContent=new Date().getFullYear());
+const mb=document.getElementById('mbtn'),nv=document.getElementById('nav');
+mb.onclick=()=>{const o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+const mo=document.querySelector('.more'),mob=mo.querySelector('button');
+mob.onclick=e=>{e.stopPropagation();const o=mo.classList.toggle('open');mob.setAttribute('aria-expanded',o)};
+document.addEventListener('click',()=>{mo.classList.remove('open');mob.setAttribute('aria-expanded','false')});
+</script>
+<script>
+const bf=document.getElementById('bf'),bm=bf.querySelector('.msg'),d=bf.date;
+d.min=new Date(Date.now()+864e5).toISOString().slice(0,10);
+bf.addEventListener('submit',e=>{e.preventDefault();
+if(!bf.checkValidity()){bm.textContent='Please choose a date and add your name, a valid email and a topic.';return}
+const b=`Meeting request\n\nPlatform: ${bf.platform.value}\nDate: ${bf.date.value}\nTime window: ${bf.time.value} (Saudi Arabia time)\nDuration: ${bf.duration.value}\n\nName: ${bf.name.value}\nEmail: ${bf.email.value}\nOrganisation: ${bf.organisation.value}\n\n${bf.topic.value}`;
+location.href='mailto:info@sustainovate.sa.com?subject='+encodeURIComponent('Meeting request: '+bf.name.value+' ('+bf.platform.value+')')+'&body='+encodeURIComponent(b);
+bm.textContent='Your email app should open with the request ready. If it does not, write to info@sustainovate.sa.com.';});
+</script>
+</body>
+</html>
