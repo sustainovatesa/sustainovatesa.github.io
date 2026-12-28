@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How We Work | SustAInovate.Co.SA</title>
+<meta name="description" content="SustAInovate.Co.SA methodology: six connected stages from understanding the engagement to measurement and improvement, with a traceable evidence base.">
+<meta property="og:title" content="How We Work | SustAInovate.Co.SA">
+<meta property="og:description" content="SustAInovate.Co.SA methodology: six connected stages from understanding the engagement to measurement and improvement, with a traceable evidence base.">
+<meta property="og:image" content="poster.jpg">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="index.html" aria-label="SustAInovate home"><img src="logo-compact.png" alt="SustAInovate.Co.SA"></a>
+<button id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="nav">&#9776;</button>
+<nav class="main" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">What We Do</a><a href="how-we-work.html" aria-current=page>How We Work</a><a href="partners.html">Our Partners</a><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a>
+<div class="more"><button type="button" aria-expanded="false">More <span aria-hidden="true">&#9662;</span></button><div class="menu"><a href="soon.html?p=selected-work">Selected Work<small>Soon</small></a><a href="soon.html?p=user-journeys">User Journeys<small>Soon</small></a><a href="soon.html?p=partner-login">Client & Partner Login<small>Soon</small></a></div></div>
+<a class="book" href="book.html">Book a Meeting</a><a class="lang" href="soon.html?p=arabic" lang="ar">العربية</a></nav>
+</div></header>
+<main>
+<section class="phero"><div class="wrap">
+<div class="eyebrow">How We Work · Our methodology</div>
+<h1>Connected stages. Clear decisions.</h1>
+<p>Each stage produces an output that supports the next decision.</p>
+</div></section>
+<section><div class="wrap"><div class="steps"><div><span class="num">01</span><b>Understanding the Engagement</b><p>Defining the problem, objective, decision-maker, scope, and required inputs.</p></div><div><span class="num">02</span><b>Diagnosis</b><p>Gathering evidence, analyzing the current position, and identifying barriers, opportunities, and assumptions.</p></div><div><span class="num">03</span><b>Developing Options</b><p>Comparing potential approaches and prioritizing them by value, readiness, resources, and implementation requirements.</p></div><div><span class="num">04</span><b>Design and Planning</b><p>Developing the solution, offerings, workflows, responsibilities, deliverables, and measurement indicators.</p></div><div><span class="num">05</span><b>Execution and Monitoring</b><p>Delivering the agreed work, managing progress, and documenting decisions and changes.</p></div><div><span class="num">06</span><b>Measurement and Improvement</b><p>Reviewing the quality of delivery, implementation, and results, and deciding whether to continue, adjust, or expand the scope.</p></div></div></div></section>
+<section class="light"><div class="wrap split">
+<div>
+<div class="eyebrow">Research and analysis</div>
+<h2>Recommendations with a traceable evidence base.</h2>
+<p>We define the analytical questions before gathering information and select sources that support the decision at hand. Depending on the engagement, inputs include:</p>
+<ul class="list"><li>Client data, offerings, revenues, and channels.</li><li>Interviews with decision-makers and relevant stakeholders.</li><li>Customer feedback, objections, and opportunity progression.</li><li>Relevant official and primary market sources.</li><li>Comparisons of relevant commercial and operational alternatives.</li></ul>
+<p>We assess the reliability, timeliness, and relevance of sources and make clear the limitations of the available data. Our analysis distinguishes between verified information, supported inference, planning assumptions, recommendations, and points requiring validation.</p>
+<div class="deliv">Artificial intelligence tools are used where appropriate, with human review of sources, calculations, and conclusions.</div>
+</div>
+<img class="photo" src="ph-board.jpg" alt="A chessboard in play" loading="lazy">
+</div></section>
+<section><div class="wrap split">
+<img class="photo" src="kings.jpg" alt="Glass and black chess kings" loading="lazy">
+<div><div class="eyebrow">Getting started</div><h2>The conversation begins with understanding.</h2>
+<ul class="list"><li>Your organization's activities and current stage.</li><li>The challenge or opportunity that warrants attention.</li><li>The desired outcome and why it is a priority.</li><li>The relevant market, customers, or partners.</li><li>The available inputs, resources, and time.</li></ul>
+<p style="color:var(--mist)">We then identify the appropriate starting point: a diagnostic assessment, a development engagement, or a business growth partnership.</p>
+<a class="btn g" href="book.html">Book a meeting</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<img src="logo.png" alt="SustAInovate.Co.SA" loading="lazy">
+<div class="links"><a href="about.html">About Us</a><a href="services.html">What We Do</a><a href="how-we-work.html">How We Work</a><a href="partners.html">Our Partners</a><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a><a href="book.html">Book a Meeting</a><a href="contact.html#privacy">Privacy</a></div>
+<div class="copy">Business &amp; Market Development and Strategic Partnerships · Kingdom of Saudi Arabia<br>© <span class="yr">2026</span> SustAInovate.Co.SA. All rights reserved. · Website by <a href="https://kjrstudioksa.com" target="_blank" rel="noopener">KJR Studio</a></div>
+</div></footer>
+<script>
+document.querySelectorAll('.yr').forEach(e=>e.textContent=new Date().getFullYear());
+const mb=document.getElementById('mbtn'),nv=document.getElementById('nav');
+mb.onclick=()=>{const o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+const mo=document.querySelector('.more'),mob=mo.querySelector('button');
+mob.onclick=e=>{e.stopPropagation();const o=mo.classList.toggle('open');mob.setAttribute('aria-expanded',o)};
+document.addEventListener('click',()=>{mo.classList.remove('open');mob.setAttribute('aria-expanded','false')});
+</script>
+
+</body>
+</html>
