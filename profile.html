@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile &amp; CV | SustAInovate.Co.SA</title>
+<meta name="description" content="Professional profile and CV of the founder of SustAInovate.Co.SA.">
+<meta property="og:title" content="Profile &amp; CV | SustAInovate.Co.SA">
+<meta property="og:description" content="Professional profile and CV of the founder of SustAInovate.Co.SA.">
+<meta property="og:image" content="poster.jpg">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="index.html" aria-label="SustAInovate.Co.SA home"><img src="logo-compact.png" alt="SustAInovate.Co.SA"></a>
+<button id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="nav">&#9776;</button>
+<nav class="main" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">What We Do</a><a href="how-we-work.html">How We Work</a><a href="partners.html">Our Partners</a><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a>
+<div class="more"><button type="button" aria-expanded="false">More <span aria-hidden="true">&#9662;</span></button><div class="menu"><a href="conferences.html">Conferences &amp; Strategic Engagements</a><a href="soon.html?p=case-study">Case Study<small>In development</small></a><a href="soon.html?p=user-journeys">User Journeys<small>In development</small></a><a href="soon.html?p=partner-login">Client & Partner Login<small>In development</small></a><a href="soon.html?p=arabic"><span lang="ar">العربية</span><small>Soon</small></a></div></div>
+<a class="book" href="book.html">Book a Meeting</a><a class="cat" href="catalogue.html">Request the Catalogue</a></nav>
+</div></header>
+<main>
+<section class="phero"><div class="wrap">
+<div class="eyebrow">Founder's Perspective · Profile &amp; CV</div>
+<h1>Profile &amp; CV.</h1>
+<p>The professional profile and curriculum vitae of Ghada Mohammed Rashwan, Founder &amp; CEO of SustAInovate.Co.SA.</p>
+</div></section><section><div class="wrap"><div class="eyebrow">In development</div><h2>This page is in development.</h2><p style="color:var(--mist)">The approved profile and CV will be published here.</p><a class="btn" href="founder.html">Back to the Founder's Perspective</a></div></section>
+</main>
+<footer><div class="wrap">
+<div class="fcols">
+<nav class="links l" aria-label="Footer"><a href="about.html">About Us</a><a href="services.html">What We Do</a><a href="how-we-work.html">How We Work</a><a href="partners.html">Our Partners</a><a href="conferences.html">Conferences &amp; Engagements</a></nav>
+<a class="flogo" href="index.html"><img src="logo.png" alt="SustAInovate.Co.SA" loading="lazy"></a>
+<nav class="links r" aria-label="Footer more"><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a><a href="book.html">Book a Meeting</a><a href="catalogue.html">Request the Catalogue</a><a href="contact.html#privacy">Privacy</a></nav>
+</div>
+<div class="copy">Business &amp; Market Development and Strategic Partnerships · Kingdom of Saudi Arabia<br>© <span class="yr">2026</span> SustAInovate.Co.SA. All rights reserved. · Website by <a href="https://kjrstudioksa.com" target="_blank" rel="noopener">KJR Studio</a></div>
+</div></footer>
+<script>
+document.querySelectorAll('.yr').forEach(e=>e.textContent=new Date().getFullYear());
+const mb=document.getElementById('mbtn'),nv=document.getElementById('nav');
+mb.onclick=()=>{const o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+const mo=document.querySelector('.more'),mob=mo.querySelector('button');
+mob.onclick=e=>{e.stopPropagation();const o=mo.classList.toggle('open');mob.setAttribute('aria-expanded',o)};
+document.addEventListener('click',()=>{mo.classList.remove('open');mob.setAttribute('aria-expanded','false')});
+</script>
+
+</body>
+</html>

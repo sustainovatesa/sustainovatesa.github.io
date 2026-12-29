@@ -15,11 +15,11 @@
 </head>
 <body>
 <header><div class="wrap">
-<a class="logo" href="index.html" aria-label="SustAInovate home"><img src="logo-compact.png" alt="SustAInovate.Co.SA"></a>
+<a class="logo" href="index.html" aria-label="SustAInovate.Co.SA home"><img src="logo-compact.png" alt="SustAInovate.Co.SA"></a>
 <button id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="nav">&#9776;</button>
 <nav class="main" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">What We Do</a><a href="how-we-work.html">How We Work</a><a href="partners.html">Our Partners</a><a href="founder.html">Founder's Perspective</a><a href="contact.html" aria-current=page>Contact Us</a>
-<div class="more"><button type="button" aria-expanded="false">More <span aria-hidden="true">&#9662;</span></button><div class="menu"><a href="soon.html?p=selected-work">Selected Work<small>Soon</small></a><a href="soon.html?p=user-journeys">User Journeys<small>Soon</small></a><a href="soon.html?p=partner-login">Client & Partner Login<small>Soon</small></a></div></div>
-<a class="book" href="book.html">Book a Meeting</a><a class="lang" href="soon.html?p=arabic" lang="ar">العربية</a></nav>
+<div class="more"><button type="button" aria-expanded="false">More <span aria-hidden="true">&#9662;</span></button><div class="menu"><a href="conferences.html">Conferences &amp; Strategic Engagements</a><a href="soon.html?p=case-study">Case Study<small>In development</small></a><a href="soon.html?p=user-journeys">User Journeys<small>In development</small></a><a href="soon.html?p=partner-login">Client & Partner Login<small>In development</small></a><a href="soon.html?p=arabic"><span lang="ar">العربية</span><small>Soon</small></a></div></div>
+<a class="book" href="book.html">Book a Meeting</a><a class="cat" href="catalogue.html">Request the Catalogue</a></nav>
 </div></header>
 <main>
 <section class="phero"><div class="wrap">
@@ -36,10 +36,10 @@
 </div>
 <form id="f" novalidate>
 <div class="row"><label>Name<input name="name" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label></div>
-<div class="row"><label>Organisation<input name="organisation" autocomplete="organization"></label>
-<label>Business objective<select name="objective"><option>Growth strategy</option><option>New business model or revenue stream</option><option>Partnerships and new markets</option><option>Technology and AI strategy</option><option>Partnering with SustAInovate</option><option>Other</option></select></label></div>
+<div class="row"><label>Organization<input name="organization" autocomplete="organization"></label>
+<label>Business objective<select name="objective"><option>Growth strategy</option><option>New business model or revenue stream</option><option>Partnerships and new markets</option><option>Technology and AI strategy</option><option>Partnering with SustAInovate.Co.SA</option><option>Other</option></select></label></div>
 <label>How can we help?<textarea name="message" required></textarea></label>
-<label style="display:flex;gap:10px;align-items:flex-start;font-size:14px"><input type="checkbox" name="consent" required style="width:auto;min-height:0;margin-top:4px"> I agree that SustAInovate may use these details to reply to my enquiry, as described in the privacy notice below.</label>
+<label style="display:flex;gap:10px;align-items:flex-start;font-size:14px"><input type="checkbox" name="consent" required style="width:auto;min-height:0;margin-top:4px"> I agree that SustAInovate.Co.SA may use these details to reply to my enquiry, as described in the privacy notice below.</label>
 <button class="btn g" type="submit" style="justify-self:start">Send message</button>
 <div class="msg" role="status"></div>
 </form>
@@ -52,9 +52,9 @@
 </main>
 <footer><div class="wrap">
 <div class="fcols">
-<nav class="links l" aria-label="Footer"><a href="about.html">About Us</a><a href="services.html">What We Do</a><a href="how-we-work.html">How We Work</a><a href="partners.html">Our Partners</a></nav>
+<nav class="links l" aria-label="Footer"><a href="about.html">About Us</a><a href="services.html">What We Do</a><a href="how-we-work.html">How We Work</a><a href="partners.html">Our Partners</a><a href="conferences.html">Conferences &amp; Engagements</a></nav>
 <a class="flogo" href="index.html"><img src="logo.png" alt="SustAInovate.Co.SA" loading="lazy"></a>
-<nav class="links r" aria-label="Footer more"><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a><a href="book.html">Book a Meeting</a><a href="contact.html#privacy">Privacy</a></nav>
+<nav class="links r" aria-label="Footer more"><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a><a href="book.html">Book a Meeting</a><a href="catalogue.html">Request the Catalogue</a><a href="contact.html#privacy">Privacy</a></nav>
 </div>
 <div class="copy">Business &amp; Market Development and Strategic Partnerships · Kingdom of Saudi Arabia<br>© <span class="yr">2026</span> SustAInovate.Co.SA. All rights reserved. · Website by <a href="https://kjrstudioksa.com" target="_blank" rel="noopener">KJR Studio</a></div>
 </div></footer>
@@ -70,7 +70,7 @@ document.addEventListener('click',()=>{mo.classList.remove('open');mob.setAttrib
 const f=document.getElementById('f'),m=f.querySelector('.msg');
 f.addEventListener('submit',e=>{e.preventDefault();
 if(!f.checkValidity()){m.textContent='Please add your name, a valid email, a message, and your consent.';return}
-const b=`Name: ${f.name.value}\nEmail: ${f.email.value}\nOrganisation: ${f.organisation.value}\nObjective: ${f.objective.value}\n\n${f.message.value}`;
+const b=`Name: ${f.name.value}\nEmail: ${f.email.value}\nOrganization: ${f.organization.value}\nObjective: ${f.objective.value}\n\n${f.message.value}`;
 location.href='mailto:info@sustainovate.sa.com?subject='+encodeURIComponent('Enquiry from '+f.name.value)+'&body='+encodeURIComponent(b);
 m.textContent='Your email app should open with the message ready. If it does not, write to info@sustainovate.sa.com.';});
 </script>

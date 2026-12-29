@@ -15,11 +15,11 @@
 </head>
 <body>
 <header><div class="wrap">
-<a class="logo" href="index.html" aria-label="SustAInovate home"><img src="logo-compact.png" alt="SustAInovate.Co.SA"></a>
+<a class="logo" href="index.html" aria-label="SustAInovate.Co.SA home"><img src="logo-compact.png" alt="SustAInovate.Co.SA"></a>
 <button id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="nav">&#9776;</button>
 <nav class="main" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">What We Do</a><a href="how-we-work.html">How We Work</a><a href="partners.html">Our Partners</a><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a>
-<div class="more"><button type="button" aria-expanded="false">More <span aria-hidden="true">&#9662;</span></button><div class="menu"><a href="soon.html?p=selected-work">Selected Work<small>Soon</small></a><a href="soon.html?p=user-journeys">User Journeys<small>Soon</small></a><a href="soon.html?p=partner-login">Client & Partner Login<small>Soon</small></a></div></div>
-<a class="book" href="book.html" aria-current=page>Book a Meeting</a><a class="lang" href="soon.html?p=arabic" lang="ar">العربية</a></nav>
+<div class="more"><button type="button" aria-expanded="false">More <span aria-hidden="true">&#9662;</span></button><div class="menu"><a href="conferences.html">Conferences &amp; Strategic Engagements</a><a href="soon.html?p=case-study">Case Study<small>In development</small></a><a href="soon.html?p=user-journeys">User Journeys<small>In development</small></a><a href="soon.html?p=partner-login">Client & Partner Login<small>In development</small></a><a href="soon.html?p=arabic"><span lang="ar">العربية</span><small>Soon</small></a></div></div>
+<a class="book" href="book.html" aria-current=page>Book a Meeting</a><a class="cat" href="catalogue.html">Request the Catalogue</a></nav>
 </div></header>
 <main>
 <section class="phero"><div class="wrap">
@@ -39,7 +39,7 @@
 <div class="row"><label>Preferred date<input name="date" type="date" required></label>
 <label>Time window<select name="time"><option>Morning (9:00 to 12:00)</option><option>Afternoon (12:00 to 16:00)</option><option>Evening (16:00 to 19:00)</option></select></label></div>
 <div class="row"><label>Name<input name="name" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label></div>
-<div class="row"><label>Organisation<input name="organisation" autocomplete="organization"></label><label>Duration<select name="duration"><option>30 minutes</option><option>60 minutes</option></select></label></div>
+<div class="row"><label>Organization<input name="organization" autocomplete="organization"></label><label>Duration<select name="duration"><option>30 minutes</option><option>60 minutes</option></select></label></div>
 <label>What would you like to discuss?<textarea name="topic" required></textarea></label>
 <button class="btn g" type="submit" style="justify-self:start">Request meeting</button>
 <div class="msg" role="status"></div>
@@ -48,9 +48,9 @@
 </main>
 <footer><div class="wrap">
 <div class="fcols">
-<nav class="links l" aria-label="Footer"><a href="about.html">About Us</a><a href="services.html">What We Do</a><a href="how-we-work.html">How We Work</a><a href="partners.html">Our Partners</a></nav>
+<nav class="links l" aria-label="Footer"><a href="about.html">About Us</a><a href="services.html">What We Do</a><a href="how-we-work.html">How We Work</a><a href="partners.html">Our Partners</a><a href="conferences.html">Conferences &amp; Engagements</a></nav>
 <a class="flogo" href="index.html"><img src="logo.png" alt="SustAInovate.Co.SA" loading="lazy"></a>
-<nav class="links r" aria-label="Footer more"><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a><a href="book.html">Book a Meeting</a><a href="contact.html#privacy">Privacy</a></nav>
+<nav class="links r" aria-label="Footer more"><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a><a href="book.html">Book a Meeting</a><a href="catalogue.html">Request the Catalogue</a><a href="contact.html#privacy">Privacy</a></nav>
 </div>
 <div class="copy">Business &amp; Market Development and Strategic Partnerships · Kingdom of Saudi Arabia<br>© <span class="yr">2026</span> SustAInovate.Co.SA. All rights reserved. · Website by <a href="https://kjrstudioksa.com" target="_blank" rel="noopener">KJR Studio</a></div>
 </div></footer>
@@ -67,7 +67,7 @@ const bf=document.getElementById('bf'),bm=bf.querySelector('.msg'),d=bf.date;
 d.min=new Date(Date.now()+864e5).toISOString().slice(0,10);
 bf.addEventListener('submit',e=>{e.preventDefault();
 if(!bf.checkValidity()){bm.textContent='Please choose a date and add your name, a valid email and a topic.';return}
-const b=`Meeting request\n\nPlatform: ${bf.platform.value}\nDate: ${bf.date.value}\nTime window: ${bf.time.value} (Saudi Arabia time)\nDuration: ${bf.duration.value}\n\nName: ${bf.name.value}\nEmail: ${bf.email.value}\nOrganisation: ${bf.organisation.value}\n\n${bf.topic.value}`;
+const b=`Meeting request\n\nPlatform: ${bf.platform.value}\nDate: ${bf.date.value}\nTime window: ${bf.time.value} (Saudi Arabia time)\nDuration: ${bf.duration.value}\n\nName: ${bf.name.value}\nEmail: ${bf.email.value}\nOrganization: ${bf.organization.value}\n\n${bf.topic.value}`;
 location.href='mailto:info@sustainovate.sa.com?subject='+encodeURIComponent('Meeting request: '+bf.name.value+' ('+bf.platform.value+')')+'&body='+encodeURIComponent(b);
 bm.textContent='Your email app should open with the request ready. If it does not, write to info@sustainovate.sa.com.';});
 </script>

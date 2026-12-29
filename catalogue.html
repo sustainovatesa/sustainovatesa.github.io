@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request the Catalogue | SustAInovate.Co.SA</title>
+<meta name="description" content="Request the SustAInovate.Co.SA catalogue.">
+<meta property="og:title" content="Request the Catalogue | SustAInovate.Co.SA">
+<meta property="og:description" content="Request the SustAInovate.Co.SA catalogue.">
+<meta property="og:image" content="poster.jpg">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="index.html" aria-label="SustAInovate.Co.SA home"><img src="logo-compact.png" alt="SustAInovate.Co.SA"></a>
+<button id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="nav">&#9776;</button>
+<nav class="main" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">What We Do</a><a href="how-we-work.html">How We Work</a><a href="partners.html">Our Partners</a><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a>
+<div class="more"><button type="button" aria-expanded="false">More <span aria-hidden="true">&#9662;</span></button><div class="menu"><a href="conferences.html">Conferences &amp; Strategic Engagements</a><a href="soon.html?p=case-study">Case Study<small>In development</small></a><a href="soon.html?p=user-journeys">User Journeys<small>In development</small></a><a href="soon.html?p=partner-login">Client & Partner Login<small>In development</small></a><a href="soon.html?p=arabic"><span lang="ar">العربية</span><small>Soon</small></a></div></div>
+<a class="book" href="book.html">Book a Meeting</a><a class="cat" href="catalogue.html" aria-current=page>Request the Catalogue</a></nav>
+</div></header>
+<main>
+<section class="phero"><div class="wrap">
+<div class="eyebrow">Request the Catalogue</div>
+<h1>The Architecture of Growth.</h1>
+<p>Request the SustAInovate.Co.SA 2026 catalogue: our services, methodology, and partnerships. Share your details and we will send it to you.</p>
+</div></section><section><div class="wrap" style="max-width:720px">
+<form id="cf" novalidate style="display:grid;gap:16px">
+<label>Name<input name="name" required autocomplete="name"></label>
+<label>Email<input name="email" type="email" required autocomplete="email"></label>
+<label>Organization<input name="org" autocomplete="organization"></label>
+<label style="display:flex;gap:10px;align-items:flex-start;font-size:14px"><input type="checkbox" name="consent" required style="width:auto;min-height:0;margin-top:4px"> I agree that SustAInovate.Co.SA may use these details to send the catalogue and reply to my request, as described in the <a href="contact.html#privacy" style="color:var(--green)">privacy notice</a>.</label>
+<button class="btn g" type="submit" style="justify-self:start">Request the catalogue</button>
+<div class="msg" role="status"></div>
+</form></div></section>
+</main>
+<footer><div class="wrap">
+<div class="fcols">
+<nav class="links l" aria-label="Footer"><a href="about.html">About Us</a><a href="services.html">What We Do</a><a href="how-we-work.html">How We Work</a><a href="partners.html">Our Partners</a><a href="conferences.html">Conferences &amp; Engagements</a></nav>
+<a class="flogo" href="index.html"><img src="logo.png" alt="SustAInovate.Co.SA" loading="lazy"></a>
+<nav class="links r" aria-label="Footer more"><a href="founder.html">Founder's Perspective</a><a href="contact.html">Contact Us</a><a href="book.html">Book a Meeting</a><a href="catalogue.html">Request the Catalogue</a><a href="contact.html#privacy">Privacy</a></nav>
+</div>
+<div class="copy">Business &amp; Market Development and Strategic Partnerships · Kingdom of Saudi Arabia<br>© <span class="yr">2026</span> SustAInovate.Co.SA. All rights reserved. · Website by <a href="https://kjrstudioksa.com" target="_blank" rel="noopener">KJR Studio</a></div>
+</div></footer>
+<script>
+document.querySelectorAll('.yr').forEach(e=>e.textContent=new Date().getFullYear());
+const mb=document.getElementById('mbtn'),nv=document.getElementById('nav');
+mb.onclick=()=>{const o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+const mo=document.querySelector('.more'),mob=mo.querySelector('button');
+mob.onclick=e=>{e.stopPropagation();const o=mo.classList.toggle('open');mob.setAttribute('aria-expanded',o)};
+document.addEventListener('click',()=>{mo.classList.remove('open');mob.setAttribute('aria-expanded','false')});
+</script>
+<script>
+const cf=document.getElementById('cf'),cm=cf.querySelector('.msg');
+cf.addEventListener('submit',e=>{e.preventDefault();
+if(!cf.checkValidity()){cm.textContent='Please add your name, a valid email, and your consent.';return}
+const b=`Catalogue request\n\nName: ${cf.name.value}\nEmail: ${cf.email.value}\nOrganization: ${cf.org.value}`;
+location.href='mailto:info@sustainovate.sa.com?subject='+encodeURIComponent('Catalogue request from '+cf.name.value)+'&body='+encodeURIComponent(b);
+cm.textContent='Your email app should open with the request ready. If it does not, write to info@sustainovate.sa.com.';});
+</script>
+</body>
+</html>

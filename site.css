@@ -154,3 +154,12 @@ footer .copy{margin-top:36px;text-align:center;font-size:13px}
 @media(max-width:760px){footer .fcols{grid-template-columns:1fr 1fr;gap:28px 16px}
 footer .flogo{grid-column:1/-1;grid-row:1;justify-self:center}
 footer .links.l{padding-right:16px}footer .links.r{padding-left:16px}footer .flogo img{height:80px}}
+/* v5: catalogue request button */
+nav.main a.cat{padding:9px 14px;border:1px solid var(--green-l);color:var(--paper)}
+nav.main a.cat:hover{background:rgba(31,122,58,.25)}
+nav.main a.cat[aria-current]{box-shadow:none;background:rgba(31,122,58,.25)}
+@media(max-width:1260px){nav.main a.cat{text-align:center;margin-top:8px}}
+header .wrap{max-width:1400px}
+nav.main{gap:16px}
+nav.main a{font-size:14px}
+nav.main a.book,nav.main a.cat{padding:9px 13px}
